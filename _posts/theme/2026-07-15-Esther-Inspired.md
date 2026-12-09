@@ -47,3 +47,5 @@ Designed and tested on macOS. It should work on Windows and Linux with the inclu
 4. Restart Typora, then select **Esther Inspired Paper** or **Esther Inspired Midnight** from the **Themes** menu.
 
 中文说明、完整截图、署名与许可证信息请见 [GitHub 仓库](https://github.com/lisitan/esther-obsidian-typora-themes)。
+
+Related adaptation: [Ink Folio · 墨笺](/fork/ink-folio/) adds a pure-white variant, compact headings, and print pagination.
