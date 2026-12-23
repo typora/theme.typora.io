@@ -24,11 +24,11 @@ Antigravity is an independent community theme inspired by the Prismatic Aura and
 
 ## Highlights
 
-- **100% Light & Dark Symmetry:** ntigravity-light.css and ntigravity-dark.css maintain 238 paired selector blocks in identical order with zero dangling CSS variables, making customization predictable across both modes.
+- **100% Light & Dark Symmetry:** `antigravity-light.css` and `antigravity-dark.css` maintain 238 paired selector blocks in identical order with zero dangling CSS variables, making customization predictable across both modes.
 - **Zero External Network Dependencies:** Pure self-contained CSS with no remote CDN font imports. Prefers modern sans-serif (Noto Sans, Noto Sans SC, Inter, PingFang SC) and CJK-aligned monospace (Maple Mono, Cascadia Code, JetBrains Mono) with clean system fallbacks.
 - **Complete Markdown & UI Coverage:** Headings with subtle gradient H1 rules, inset pill bars for blockquotes and all five GitHub-style alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION), focused code-block prism glow, six-step CodeMirror syntax highlighting, long-code table wrapping, task lists, footnotes, LaTeX/MathJax, focus mode, source code mode, and Windows Seamless title bar alignment.
 - **Native Light & Dark Mermaid Diagrams:** Uses Typora's --mermaid-theme (default / dark) plus tailored styling for flowcharts, sequence diagrams, state diagrams, class diagrams (class / classDiagram), ER diagrams, and six-step spectrum pie charts.
-- **High-Contrast Print & PDF Export:** ntigravity-dark.css overrides all :root color tokens in @media print so dark-mode documents export cleanly onto white paper without invisible headings or dark code slabs.
+- **High-Contrast Print & PDF Export:** `antigravity-dark.css` overrides all :root color tokens in @media print so dark-mode documents export cleanly onto white paper without invisible headings or dark code slabs.
 
 ## Screenshots
 
@@ -52,9 +52,9 @@ Antigravity is an independent community theme inspired by the Prismatic Aura and
 
 ## Installation
 
-1. Click **Download** above to get ntigravity-typora-theme.zip and extract it.
+1. Click **Download** above to get `antigravity-typora-theme.zip` and extract it.
 2. In Typora, open **Preferences → Appearance → Open Theme Folder**.
-3. Copy ntigravity-light.css and ntigravity-dark.css into the theme folder.
+3. Copy `antigravity-light.css` and `antigravity-dark.css` into the theme folder.
 4. Restart Typora and select **Antigravity Light** or **Antigravity Dark** from the **Themes** menu. For the most integrated look on Windows, enable the **Unibody / Seamless** window style and restart Typora.
 
 ## Compatibility
