@@ -2,9 +2,9 @@
 layout: theme
 title: Sweet Sweet
 category: theme
-homepage: https://github.com/manupanizo/buah-typora-theme
-download: https://github.com/manupanizo/typora-theme-sweet-sweet/releases/latest
-author: manupanizo
+homepage: https://github.com/manugarden/typora-theme-sweet-sweet
+download: https://github.com/manugarden/typora-theme-sweet-sweet/releases/latest
+author: manu
 thumbnail: sweet-sweet.jpg
 license: Apache-2.0
 ---
@@ -34,7 +34,7 @@ The theme styles every part of Typora's editor — not just the document body, b
 
 1. In Typora, open **Preferences → Appearance → Open Theme Folder**.
 
-2. Copy `Sweet Sweet.css` into that folder.
+2. Copy `sweet-sweet.css` into that folder.
 
 3. (Optional) If you want the recommended fonts, install:
 
@@ -78,4 +78,4 @@ Apache-2.0. See [LICENSE](LICENSE) for details.
 
 ## Author
 
-[Manu Panizo](manupanizo.com)
+[manu](https://manu.garden)
